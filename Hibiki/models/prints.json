@@ -1,0 +1,218 @@
+[
+  {
+    "name": "lanternbank",
+    "model": "digital-art-4x",
+    "original": [
+      1923,
+      818
+    ],
+    "width": 3846,
+    "height": 1636,
+    "sha256": "60d00f7e2a3e1965ad26c2da05712c0fee70ed86419e53d74932911ed316971d",
+    "bytes": 9237776
+  },
+  {
+    "name": "dawn",
+    "model": "digital-art-4x",
+    "original": [
+      1672,
+      941
+    ],
+    "width": 3344,
+    "height": 1882,
+    "sha256": "5c8e8ef8866640b8dfb7926adf5db8c12381689a8b0ed0c087b1da74df829b9b",
+    "bytes": 6871078
+  },
+  {
+    "name": "river",
+    "model": "digital-art-4x",
+    "original": [
+      1672,
+      941
+    ],
+    "width": 3344,
+    "height": 1882,
+    "sha256": "63546c707d062d74ec149231870d3d54ed1a358630fea36832493a201f2324bc",
+    "bytes": 5934403
+  },
+  {
+    "name": "cloud",
+    "model": "high-fidelity-4x",
+    "original": [
+      1672,
+      941
+    ],
+    "width": 3344,
+    "height": 1882,
+    "sha256": "8db006912bc97311f91ee1e83667276f41aa29aeba76e6cb4ee4a2c0febab2eb",
+    "bytes": 7615622
+  },
+  {
+    "name": "inland",
+    "model": "digital-art-4x",
+    "original": [
+      1921,
+      819
+    ],
+    "width": 3842,
+    "height": 1638,
+    "sha256": "ba71aee930b04d5602f15c9c9f2117c24221b5407fb72b431b9168d6b79bade0",
+    "bytes": 6167289
+  },
+  {
+    "name": "underpass",
+    "model": "digital-art-4x",
+    "original": [
+      1923,
+      818
+    ],
+    "width": 3846,
+    "height": 1636,
+    "sha256": "6bca95a0f6c0927fe6368e2b29a1f8dfa6b2fd0e3ad302dacf72422223fe89bd",
+    "bytes": 6701147
+  },
+  {
+    "name": "canal",
+    "model": "digital-art-4x",
+    "original": [
+      1923,
+      818
+    ],
+    "width": 3846,
+    "height": 1636,
+    "sha256": "fe33191b2ae9e8b1b04df7586d3e0d9219d356cc36e33bb194721f24f457b708",
+    "bytes": 8558279
+  },
+  {
+    "name": "snow",
+    "model": "high-fidelity-4x",
+    "original": [
+      1922,
+      818
+    ],
+    "width": 3844,
+    "height": 1636,
+    "sha256": "b2a1996362a15651ce78e66d06ba752ac57be60c2bc6bf1b23d9ed8627da2c87",
+    "bytes": 8761013
+  },
+  {
+    "name": "roofs",
+    "model": "digital-art-4x",
+    "original": [
+      1672,
+      941
+    ],
+    "width": 3344,
+    "height": 1882,
+    "sha256": "10a894f5ae0da23042d9846f2418abccdb996a749e8dc1f9f3a1f8c086a7f6bd",
+    "bytes": 4162180
+  },
+  {
+    "name": "ridge",
+    "model": "digital-art-4x",
+    "original": [
+      2172,
+      724
+    ],
+    "width": 4344,
+    "height": 1448,
+    "sha256": "40cdc7f3e2eea7130c83d044348b471e32d9d38ed3768b282e9ef690d0698685",
+    "bytes": 5258447
+  },
+  {
+    "name": "garden",
+    "model": "high-fidelity-4x",
+    "original": [
+      1672,
+      941
+    ],
+    "width": 3344,
+    "height": 1882,
+    "sha256": "cdfcff43d3444faa5016f63634898dc7e1ab031cc86b2c17d80c6d4f91c54b3e",
+    "bytes": 9952321
+  },
+  {
+    "name": "wing",
+    "model": "digital-art-4x",
+    "original": [
+      1672,
+      941
+    ],
+    "width": 3344,
+    "height": 1882,
+    "sha256": "05b669c8bbe82efa49e1e5746592d78a40bce149f1796373e66ba15c574ef523",
+    "bytes": 5937755
+  },
+  {
+    "name": "canopy",
+    "model": "digital-art-4x",
+    "original": [
+      1672,
+      941
+    ],
+    "width": 3344,
+    "height": 1882,
+    "sha256": "2cca1cf9eba0d3930eedd06e0e79bfb93d6615e7ece12e2919d8dcab10061078",
+    "bytes": 3060181
+  },
+  {
+    "name": "year",
+    "model": "digital-art-4x",
+    "original": [
+      2172,
+      724
+    ],
+    "width": 4344,
+    "height": 1448,
+    "sha256": "026830711388164aa917bda0bf855689ac7e8187e4f96eab3421937a69ef6201",
+    "bytes": 10868205
+  },
+  {
+    "name": "stratos",
+    "model": "high-fidelity-4x",
+    "original": [
+      1672,
+      941
+    ],
+    "width": 3344,
+    "height": 1882,
+    "sha256": "fe2bd4bf3d63af1df09fe947180a95e6f67185b18020b015409642b8660125b6",
+    "bytes": 6686419
+  },
+  {
+    "name": "lettering",
+    "model": "digital-art-4x",
+    "original": [
+      1024,
+      1536
+    ],
+    "width": 2048,
+    "height": 3072,
+    "sha256": "d0088125efc2e463a3fb31481c87e5ba33345a3dd2b2f65d0fbd9a328d491b5d",
+    "bytes": 2011172
+  },
+  {
+    "name": "hillside",
+    "model": "high-fidelity-4x",
+    "original": [
+      1983,
+      793
+    ],
+    "width": 3966,
+    "height": 1586,
+    "sha256": "ba91db80aead6d8c2a15eea40b9375b4acd0a63bf1b0b9007aed1231e3988e95",
+    "bytes": 9741760
+  },
+  {
+    "name": "bay",
+    "model": "high-fidelity-4x",
+    "original": [
+      1672,
+      941
+    ],
+    "width": 3344,
+    "height": 1882,
+    "sha256": "bdef91dba3276971ab6fa19d23dfa01b7614030996ecf7d35d5441a8799180be",
+    "bytes": 9561833
+  }
+]

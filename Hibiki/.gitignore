@@ -1,0 +1,18 @@
+# Local toolchains
+.venv/
+node_modules/
+**/__pycache__/
+*.pyc
+
+# Rebuildable outputs and test artifacts
+/dist/
+/checks/
+/archive/
+/candidate/
+/Release/
+
+# Runtime / export ephemera
+/library/.stop
+/models/export.log
+*.tmp
+*.work

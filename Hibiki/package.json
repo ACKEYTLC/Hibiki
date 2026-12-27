@@ -1,0 +1,32 @@
+{
+  "name": "hibiki",
+  "version": "1.0.0",
+  "description": "Hibiki | a local listening archive for Nujabes",
+  "scripts": {
+    "test": "node tools/check.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "build:win": "npm run build && node tools/windows.mjs",
+    "zip:win": "npm run build && node tools/windows.mjs --zip",
+    "start": "node serve.mjs",
+    "verify": "node tools/verify.mjs",
+    "profile": "node tools/profile.mjs",
+    "report": "node tools/report.mjs"
+  },
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/cormorant-garamond": "^6.0.0",
+    "@fontsource-variable/dm-sans": "^6.0.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@electron/get": "5.1.1",
+    "7zip-bin": "5.2.0",
+    "electron": "45.8.2",
+    "playwright": "^1.66.1",
+    "resedit": "3.1.1",
+    "vite": "^8.4.6"
+  },
+  "private": true
+}

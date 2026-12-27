@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#eee5d4">
+<title>Nujabes · 余響</title>
+<link rel="icon" href="/mark.svg">
+<link rel="preload" href="/prints/dawn.png" as="image" crossorigin="anonymous">
+<link rel="preload" href="/art/signature.png" as="image">
+</head>
+<body data-view="opening">
+<canvas id="stage" aria-hidden="true"></canvas>
+<div id="vignette"></div>
+<main id="opening">
+  <div class="title"><div class="signature"><img src="/art/signature.png" alt="Nujabes"><span class="seal">余響</span></div>
+    <p>瀬葉 淳 <i></i> 1974 — 2010</p>
+  </div>
+  <button id="enter"><span class="entry-disc"><i data-i="play"></i></span><span>落针聆听</span></button>
+  <small class="hint"><i data-i="headphone"></i>建议佩戴耳机</small>
+</main>
+<header class="chrome">
+  <button id="brand" class="signature" aria-label="回到序幕"><img src="/art/signature.png" alt="Nujabes"><span class="seal">余響</span></button>
+  <nav id="nav" aria-label="浏览">
+    <button data-nav="collection">唱片收藏</button>
+    <button data-nav="journey">音乐旅程</button>
+    <button data-nav="letters">Luv(sic) 六部曲</button>
+  </nav>
+  <button id="back"><i data-i="left"></i> 返回唱片馆</button>
+  <div id="chapter"></div>
+  <aside>
+    <button id="visuals" title="切换画面  /  V" aria-controls="choices" aria-expanded="false"><i data-i="gem"></i><span></span></button>
+    <button id="library" data-i="search" title="曲目索引与书签  /  Ctrl K" aria-haspopup="dialog"></button>
+    <button id="settings" data-i="settings" title="设置与快捷键  /  S"></button>
+    <button id="full" data-i="full" title="全屏  /  F"></button>
+  </aside>
+</header>
+<section id="choices" aria-label="选择画面" hidden></section>
+<section id="caption">
+  <div class="caption-row">
+    <button id="prevAlbum" data-i="left" title="上一张唱片"></button>
+    <button id="album" title="翻开曲目">
+      <h1 id="albumTitle"></h1>
+      <span id="summary"></span>
+    </button>
+    <button id="nextAlbum" data-i="right" title="下一张唱片"></button>
+  </div>
+  <button id="openList"><i data-i="list"></i>查看曲目</button>
+</section>
+
+<section id="feature" aria-label="选曲预览">
+  <div class="orbit-heading"><span>从星夜，到黎明</span><h2>A Listening <em>Journey</em></h2></div>
+  <div id="atlas"></div>
+  <div class="posthead"><span>音楽往復書簡</span><span>POST CARD</span></div>
+  <div id="letterpress" aria-hidden="true">
+    <svg viewBox="0 0 200 102">
+      <g fill="none" stroke="currentColor" stroke-width="1.4">
+        <circle cx="149" cy="51" r="48"/><circle cx="149" cy="51" r="43"/>
+        <path d="M110 35h78m-78 33h78M2 32c30 0 39-14 64-7s41 13 62 3M2 43c30 0 39-14 64-7s41 13 58 4M2 54c30 0 39-14 64-7s41 13 58 4M2 65c30 0 39-14 64-7s41 13 60 4M2 76c30 0 39-14 64-7s41 13 63 3"/>
+      </g>
+      <g text-anchor="middle" fill="currentColor" font-family="DM" letter-spacing="1.3">
+        <text x="149" y="29" font-size="10">余　響</text>
+        <text id="cancelNo" x="155" y="58" font-size="18">I / VI</text>
+        <text x="149" y="83" font-size="9">TOKYO</text>
+      </g>
+    </svg>
+  </div>
+  <button id="previewPlay"><i data-i="play"></i><span><small id="place"></small><b id="selected"></b></span></button>
+  <p id="inscription"></p>
+</section>
+<section id="panel">
+  <div class="heading"><div><small id="sub"></small><h2 id="panelTitle"></h2></div>
+    <button id="close" data-i="close" title="收起曲目"></button></div>
+  <div class="listbar"><button id="begin"><i data-i="play"></i><span>从头播放</span></button><span id="legend"></span></div>
+  <div id="tracks"></div>
+</section>
+<footer id="player" class="chrome">
+  <div id="transport"><time id="elapsed">0:00</time>
+    <label id="scrub">
+      <input type="range" id="progress" aria-label="拖动播放位置" value="0" max="1" step=".01">
+      <span id="marks"></span>
+      <output id="hoverTime"></output>
+    </label>
+    <time id="duration">0:00</time>
+  </div>
+  <div id="dock">
+    <button id="now" title="进入聆听画面">
+      <img id="thumb" alt=""><span><b id="song"></b><small id="byline"></small></span><i data-i="open"></i>
+    </button>
+    <div class="playbuttons">
+      <button id="previous" data-i="prev" title="上一首  /  P"></button>
+      <button id="play" title="播放或暂停  /  空格"></button>
+      <button id="next" data-i="next" title="下一首  /  N"></button>
+    </div>
+    <div class="volume">
+      <button id="bookmark" data-i="bookmark" title="收藏此刻的画面与音乐  /  B"></button>
+      <button id="mute" title="静音  /  M"></button>
+      <input type="range" id="volume" aria-label="音量" min="0" max="1" step=".01">
+      <button id="pure" data-i="pure" title="纯净模式  /  H"></button>
+    </div>
+  </div>
+</footer>
+<dialog id="finder" aria-label="曲目索引">
+  <div class="heading">
+    <div><small>余 響　 /　唱 片 索 引</small><h2>Listening <em>Index</em></h2></div>
+    <button id="closeIndex" title="关闭索引" data-i="close"></button>
+  </div>
+  <label class="query"><i data-i="search"></i><input type="search" id="lookup" aria-label="搜索曲目" placeholder="搜索曲名、音乐人、专辑或画面" autocomplete="off" autofocus><kbd>Ctrl K</kbd></label>
+  <div class="index-tabs"><button id="allSongs">全部曲目 <span></span></button><button id="saved">时光书签 <span></span></button><small id="hitCount" aria-live="polite"></small></div>
+  <div id="matches"></div>
+  <div class="actions">↑ ↓　选择曲目　　 Enter　播放 <span>聆听时按 B 收藏此刻</span></div>
+</dialog>
+<dialog id="prefs">
+  <div class="heading"><h3>聆听设置</h3><button id="dismiss" data-i="close" title="关闭"></button></div>
+  <h4>画面质量</h4>
+  <div class="choices"><button data-quality="auto">自动</button><button data-quality="high">精细</button><button data-quality="low">轻量</button></div>
+  <h4>键盘快捷键</h4>
+  <div id="keys"></div>
+  <div id="details"></div>
+</dialog>
+<output id="toast" role="status"></output>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

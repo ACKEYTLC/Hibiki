@@ -1,0 +1,24 @@
+{
+  "source": "Nujabes - Modal Soul.flac",
+  "startSamples": [
+    0,
+    7733964,
+    21303240,
+    32650464,
+    47506284,
+    58994040,
+    68444964,
+    81226320,
+    92223684,
+    107268840,
+    119669760,
+    130237884,
+    138253500,
+    148617000
+  ],
+  "totalSamples": 168025704,
+  "sourcePCM": "82d29be5deff9dfc19ec7c53df1703e7",
+  "concatenatedPCM": "82d29be5deff9dfc19ec7c53df1703e7",
+  "rate": 44100,
+  "bits": 16
+}

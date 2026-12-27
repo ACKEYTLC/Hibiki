@@ -1,0 +1,9 @@
+# Only the application tree and repository metadata are versioned.
+# Raw album masters, the download manifest, and temporary staging stay local.
+/*
+!/Hibiki/
+!/README.md
+!/LICENSE
+!/NOTICE.md
+!/.gitignore
+!/.gitattributes

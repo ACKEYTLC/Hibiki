@@ -1,0 +1,202 @@
+@font-face{font-family:Display;src:url('@fontsource-variable/cormorant-garamond/files/cormorant-garamond-latin-wght-italic.woff2') format('woff2');font-weight:300 700;font-style:italic;font-display:swap}
+
+/* The programmes share transport and rows, but have their own printed format. */
+body:is([data-view=letters],[data-view=journey]) #panel{box-shadow:none;background:none;padding:0}
+body:is([data-view=letters],[data-view=journey]) #panel:before{display:none}
+body:is([data-view=letters],[data-view=journey]) #feature{
+  visibility:visible;inset:16% auto auto 6.75%;width:46%;height:64%;translate:none;text-align:left;pointer-events:none}
+#feature button{pointer-events:auto}
+#feature h2{font-size:min(5.14vw,8vh);font-weight:500}
+#previewPlay{display:flex;align-items:center;gap:1.32vw;text-align:left;position:absolute;bottom:8.9%;left:0}
+#previewPlay i{width:clamp(42px,6.65vh,78px);aspect-ratio:1;border-radius:50%;border:1px solid;
+ transition:background .31s,color .31s,border-color .31s}
+#previewPlay:hover i{background:var(--red);color:#171c2e;border-color:var(--red)}
+#previewPlay i svg{width:41%}
+#previewPlay span{display:grid;gap:.52vh}
+#previewPlay small,.posthead,.orbit-heading span{font:500 clamp(10px,1.32vh,15px) var(--font);letter-spacing:.26em}
+#previewPlay b{font:560 min(4.6vh,3.36vw)/1 var(--serif)}
+#inscription{position:absolute;bottom:0;font:400 clamp(13px,1.78vh,22px)/1.4 var(--serif);letter-spacing:.15em}
+#letterpress,.posthead{display:none}
+body:is([data-view=journey],[data-view=letters]) .row{position:relative}
+.row:focus-visible{outline-offset:-2px}
+.row .name{white-space:nowrap}
+.row time{flex:none}
+.row.active time:before{content:'♪';position:absolute;right:-1.1em;color:var(--red)}
+
+/* A constellation traced across the illuminated rooftops. */
+body[data-view=journey]{background:#091625;--red:#ffd692;--gold:#ffd496}
+body[data-view=journey] #vignette{
+ background:linear-gradient(90deg,#07111d6b,transparent 33%,#09172ad9 64%,#091423fa),
+ linear-gradient(0deg,#040d19fa, #06142458 27%,#16263508 53%,#0c1c2c71 75%,#030b17d9)}
+body[data-view=journey] #panel{
+  top:16%;right:6.4%;height:65.8%;width:36.9%;color:#fff6e4;--ink2:#d9d4ca;--red:var(--gold)}
+body[data-view=journey] #panelTitle{display:none}
+body[data-view=journey] #sub{font-size:clamp(10px,1.27vh,15px);letter-spacing:.25em}
+body[data-view=journey] .listbar{order:3;margin:2vh 0 0}
+body[data-view=journey] #legend{display:none}
+body[data-view=journey] #begin{
+ color:var(--gold);border-bottom:1px solid #f9d79c77;font-size:clamp(12px,1.56vh,17px);padding:0 0 6px;letter-spacing:.18em}
+body[data-view=journey] #begin:after{content:'→';margin-left:1.1em;transition:transform .35s}
+body[data-view=journey] #begin:hover:after{transform:translateX(7px)}
+body[data-view=journey] .heading{margin-bottom:.8vh}
+body[data-view=journey] #tracks{
+  background:none;border-color:#ffedc055;scrollbar-color:#d6bb8a60 transparent}
+body[data-view=journey] .row{
+ gap:.85vw;padding:0 1.1em 0 .6em;border-color:#f9ecd02b;min-height:clamp(30px,5.07vh,76px);
+ font-size:clamp(13px,min(1.29vw,2.18vh),24px);color:#f3ebdc;transition:color .3s,padding .46s var(--ease)}
+body[data-view=journey] .row:hover{background:none}
+body[data-view=journey] .row small{font-size:.76em;font-weight:400;letter-spacing:.09em;color:#edd4ac}
+body[data-view=journey] .row :is(.mood,time){font-size:clamp(11px,1.39vh,16px);letter-spacing:.08em}
+body[data-view=journey] .row.preview{
+ background:linear-gradient(90deg,transparent,#fff5ce1f 23%,#ffde9321 72%,transparent);
+ padding-left:1.35em;color:#ffdd9f}
+body[data-view=journey] .row.preview:before{content:'✦';position:absolute;left:0;font-size:.86em;color:var(--gold)}
+body[data-view=journey] .row.active time:before{right:0}
+body[data-view=journey] .row.preview :is(.mood,time){color:inherit}
+.orbit-heading{margin-top:3.56vh;text-shadow:0 1px 13px #001225}
+.orbit-heading span{display:flex;align-items:center;gap:16px;color:var(--gold)}
+.orbit-heading span:before{content:"";width:3.7vw;height:1px;background:currentColor}
+.orbit-heading h2{margin-top:.19em}
+.orbit-heading em{font-weight:460}
+body[data-view=journey] #previewPlay,body[data-view=journey] #inscription{text-shadow:0 1px 9px #001225}
+body[data-view=journey] #previewPlay :is(small,i){color:var(--gold)}
+body[data-view=journey] #previewPlay i{background:#030f2266}
+body[data-view=journey] #previewPlay:hover i{color:#0a1825;background:var(--gold)}
+#atlas{position:absolute;inset:29% 2% 33% -1%;color:#ffde9a;filter:drop-shadow(0 1px 3px #07142166)}
+#atlas .route{width:100%;height:100%}
+#atlas .star{position:absolute;translate:-50% -50%;width:clamp(30px,3.38vw,59px);aspect-ratio:1;display:grid;
+ place-items:center;border-radius:50%;color:#ffdfa4;transition:transform .33s,color .43s}
+#atlas .star small{position:absolute;bottom:-1.32em;font-size:clamp(10px,1.15vh,13px);letter-spacing:.1em;font-weight:550;color:#fff5e1}
+#atlas .star svg{width:32%;height:32%;filter:drop-shadow(0 0 6px #ffbc3f);transition:transform .53s var(--ease)}
+#atlas .star:nth-child(3n) svg{width:23%;height:23%}
+#atlas .star:nth-child(odd) small{top:-1.33em;bottom:auto}
+#atlas .route path{animation:orbit 26s linear infinite}
+@keyframes orbit{to{stroke-dashoffset:-90}}
+#atlas .star:hover svg,#atlas .star[aria-pressed=true] svg{transform:scale(1.68);color:#fff6cf}
+#atlas .star:before,#atlas .star:after{content:'';position:absolute;inset:30%;border:1px solid #fce9b9ab;border-radius:50%;opacity:0;transition:opacity .38s,inset .51s var(--ease)}
+#atlas .star[aria-pressed=true]:before{opacity:1;inset:6%}
+#atlas .star[aria-pressed=true]:after{opacity:.76;inset:-4%;border:1px dashed #ffde9470;animation:rotate 33s linear infinite}
+#line{stroke-dasharray:100;transition:stroke-dashoffset 1.27s var(--ease)}
+
+/* Six letters laid out like a folio of Japanese picture postcards. */
+body[data-view=letters]{
+  --paper:#f4ead2;--red:#a7331c;--ink:#311e18;--ink2:#745940;color:var(--ink);
+  background:linear-gradient(113deg,#e2d0ac80,#fff9ed4a 31%,#ecdcbd75 97%),var(--paper)}
+body[data-view=letters]:before{content:"";position:fixed;inset:0;background:url('/washi.svg');opacity:.175;mix-blend-mode:multiply;pointer-events:none}
+body[data-view=letters] #vignette{background:none}
+body[data-view=letters] #vignette:before{
+  content:"";position:absolute;z-index:-1;inset:15.25% 45.01% 27.26% 5.85%;background:#fff8e7;
+  box-shadow:1px 3px 2px #4628063b,2px 9px 21px #4f341f3a}
+body[data-view=letters] #stage{
+  inset:16.7% auto auto 6.78%;width:47.24%;height:54.56%;z-index:1;
+  outline:1px solid #4e372431;outline-offset:3px;pointer-events:none}
+body[data-view=letters] :is(#feature,#player,header){z-index:2;text-shadow:none}
+body[data-view=letters] #player{--track:#6b4b2a52}
+body[data-view=letters] #brand img{filter:none}
+body[data-view=letters] nav button{color:var(--ink2)}
+body[data-view=letters] nav button.active{color:var(--ink)}
+body[data-view=letters] nav button:hover{color:var(--red)}
+body[data-view=letters] #feature{inset:13% auto auto 6.78%;width:47.24%;height:70%}
+body[data-view=letters] .orbit-heading,body[data-view=letters] #atlas{display:none}
+body[data-view=letters] .posthead{display:flex;justify-content:space-between;font-size:clamp(10px,1.22vh,15px);color:#795535;letter-spacing:.28em}
+body[data-view=letters] .posthead span:last-child{font-family:var(--serif);font-weight:700}
+body[data-view=letters] #letterpress{position:absolute;bottom:7.4%;right:-3%;width:34%;display:block;rotate:-13deg;color:#922816;opacity:.92}
+#letterpress svg{width:100%;height:auto;filter:drop-shadow(0 0 .8px #fff4d986)}
+body[data-view=letters] #previewPlay{gap:1.05vw;bottom:1.4%}
+body[data-view=letters] #previewPlay i{width:clamp(32px,5vh,71px);color:var(--red)}
+body[data-view=letters] #previewPlay:hover i{color:var(--ivory)}
+body[data-view=letters] #previewPlay b{font:600 min(1.68vw,2.74vh)/1 var(--serif);letter-spacing:.18em}
+body[data-view=letters] #previewPlay small{color:var(--red);letter-spacing:.09em;font-size:clamp(10px,1.25vh,15px)}
+body[data-view=letters] #inscription{bottom:2.12%;left:22%;letter-spacing:.06em;font:500 min(1.24vw,1.93vh)/1.74 var(--serif)}
+body[data-view=letters] #panel{width:34.8%;right:6.73%;top:15%;height:67.66%;border-top:2px solid #a5352091;padding-top:2.1vh}
+body[data-view=letters] .heading{align-items:flex-start;gap:2px}
+body[data-view=letters] #panel h2{font-size:min(3.72vw,6.71vh);font-weight:600;white-space:nowrap}
+body[data-view=letters] #panel h2 em{color:#9b331f;font-weight:520}
+body[data-view=letters] .listbar{margin:1.32vh 0 1.57vh}
+body[data-view=letters] #tracks{border-color:#7541106b;flex:1}
+body[data-view=letters] .row{
+  padding:0 1.25em 0 0;gap:1.07vw;min-height:clamp(40px,7.28vh,132px);height:16.66%;border-color:#593c2552;
+  font:600 clamp(14px,min(1.58vw,2.57vh),26px) var(--serif);color:#412c23}
+body[data-view=letters] .row :is(small,time,.mood){font:450 clamp(11px,1.38vh,17px) var(--font)}
+body[data-view=letters] .row small{width:1.6em;letter-spacing:.1em}
+body[data-view=letters] .row time:before{right:.1em}
+body[data-view=letters] .row.preview{color:#a6381b;background:linear-gradient(90deg,transparent,#dba86742,transparent)}
+body[data-view=letters] .row.preview .mood{color:#a6381b}
+body[data-view=letters] .row.preview small{font-weight:600;color:var(--red)}
+.postage{width:clamp(45px,min(5.6vw,8.1vh),103px);height:74%;object-fit:cover;border:3px dotted #f4ebd5;outline:1px solid #4d371933;outline-offset:0;
+ filter:saturate(.73);transition:transform .45s var(--ease),filter .35s}
+.preview .postage{transform:rotate(-5deg) scale(1.06);filter:saturate(1.1) drop-shadow(1px 2px 2px #593d2138)}
+body[data-view=letters] #toast{z-index:3}
+
+/* Liner notes, contact sheet and common controls */
+body[data-view=album] #panel{border-left:.57vw solid var(--red);padding-left:2.54vw}
+body[data-view=album] .row{padding-right:1em}
+body[data-view=album] .row.active time:before{right:0}
+body[data-view=album] .row:hover{
+ background:linear-gradient(90deg,transparent,#bb873b20,transparent);color:var(--red)}
+body[data-view=album] #panelTitle{font-style:italic}
+#choices{width:min(482px,92vw);padding:1.48vh 19px;background:#10141aeb;backdrop-filter:blur(15px);border-color:#f1debf60}
+#choices button{font-size:clamp(11px,1.46vh,14px);padding:.72vh 0;letter-spacing:.05em;gap:10px}
+#choices button img{width:clamp(46px,7vh,81px);aspect-ratio:16/9;object-fit:cover;opacity:.76;transition:opacity .24s,transform .4s var(--ease)}
+#choices button:is(:hover,[aria-pressed=true]) img{opacity:1;transform:scale(1.052)}
+#choices button[aria-pressed=true] img{outline:1px solid #ffcf93;outline-offset:2px}
+#choices button[aria-pressed=true]::before{display:none}
+#choices small{margin-left:auto;color:#ffe5b3}
+@media (max-aspect-ratio:109/100){
+  body[data-view=journey] #feature{inset:14.4% auto auto 7%;width:86%;height:28%}
+  .orbit-heading{margin-top:0}.orbit-heading span{font-size:10px}
+  #feature h2{font-size:min(8.4vw,4.73vh)}
+  #atlas{inset:31% 0 32%}
+  #atlas .star{width:7.75vw;max-width:39px}
+  #atlas .star small{display:none}
+  #previewPlay{bottom:8.1%;gap:3vw}
+  #previewPlay i{width:32px}
+  #previewPlay small{display:none}
+  #previewPlay b{font-size:clamp(18px,5vw,32px)}
+  #inscription{font-size:min(3.24vw,1.7vh);letter-spacing:.06em;bottom:-3%}
+  body[data-view=journey] #panel{width:86%;right:7%;top:45%;height:40%}
+  body[data-view=journey] .row{min-height:39px;gap:3vw}
+  body[data-view=journey] .listbar{position:absolute;right:9%;top:0;margin:0;height:38px;justify-content:center}
+  body[data-view=journey] .heading{margin:0}
+  body[data-view=journey] #begin{font-size:11px;letter-spacing:.02em;padding-bottom:0;border:none}
+  body[data-view=journey] #begin:after{display:none}
+  body[data-view=journey] #sub{letter-spacing:.06em;font-size:10px}
+  body[data-view=letters] #feature{inset:14% auto auto 7%;width:86%;height:30%}
+  body[data-view=letters] #stage{width:86%;height:23.3%;top:14.7%;left:7%}
+  body[data-view=letters] #vignette:before{inset:13.95% 5.4% 61.23%}
+  body[data-view=letters] .posthead{display:none}
+  body[data-view=letters] #letterpress{bottom:11%;width:26%}
+  body[data-view=letters] #previewPlay{gap:1.65vw;bottom:0}
+  body[data-view=letters] #previewPlay b{font-size:3.46vw}
+  body[data-view=letters] #previewPlay small{display:none}
+  body[data-view=letters] #inscription{left:28%;font-size:min(2.78vw,1.54vh);letter-spacing:0;bottom:1.3%}
+  body[data-view=letters] #panel{inset:46% 7% auto;width:86%;height:39%;padding-top:1vh}
+  body[data-view=letters] #panel h2{font-size:min(7.1vw,4vh);margin:0}
+  body[data-view=letters] #sub{display:none}
+  body[data-view=letters] .listbar{margin:0 0 .7vh}
+  body[data-view=letters] .row{gap:2.65vw;font-size:clamp(14px,3.84vw,20px);min-height:41px}
+  body[data-view=letters] #tracks{background:none}
+  body[data-view=letters] .row .postage{width:11vw;max-width:75px}
+  #choices:not([hidden]){padding-inline:13px;column-gap:14px}
+  #choices button{letter-spacing:0;font-size:11px;gap:6px}
+  #choices button img{width:11vw}
+  #choices small{font-size:9px}
+}
+@media(max-width:370px){
+  .row .mood,body[data-view=journey] #sub{display:none}
+  #choices small{display:none}
+}
+
+
+/* Light paintings need enough indigo behind the engraved route. */
+body[data-view=journey] #vignette:after{
+ content:"";position:absolute;inset:0;opacity:0;background:linear-gradient(90deg,#04172c6b,#03192e75 46%,#0a1629bf 66%,transparent);
+ transition:opacity .72s var(--ease)}
+body[data-view=journey][data-paper-light=bright] #vignette:after{opacity:1}
+#atlas .star small{text-shadow:0 1px 4px #091525,0 0 3px #061424}
+body[data-view=letters] #letterpress{filter:drop-shadow(0 0 1px #ffe7ca4a)}
+@media(max-aspect-ratio:109/100){
+ body[data-view=journey] #vignette{background:linear-gradient(0deg,#05111efc,#061225ce 34%,#0b182abb 52%,#04111c45 72%,#041322ef)}
+ body[data-view=journey] #atlas{top:34%}
+}
+
